@@ -4,239 +4,360 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>منهج الصلاح والفوز — لتعرية الباطل وفهم الدين</title>
-    <link rel="stylesheet" href="style.css">
-    <meta name="description" content="الهرم البحثي المتدرج للتدبر من القاعدة للقمة - منهج الصلاح والفوز لتعرية الباطل وفهم الدين عبر التحليل اللغوي، والآيات القرآنية، ومقارنة الأديان، وفرز المحكم من المتشابه. تصميم: صلاح الدين فوزي بن تعاريت.">
-    <meta name="keywords" content="منهج الصلاح والفوز, الهرم البحثي المتدرج, تدبر القرآن, تعرية الباطل, المحكم والمتشابه, صلاح الدين فوزي بن تعاريت, القراءات القرآنية, حفص, قالون, ورش">
-    <meta name="author" content="صلاح الدين فوزي بن تعاريت">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://tsts4242.github.io/manhaj-pyramid/">
-    <!-- وسوم المشاركة على وسائل التواصل الاجتماعي (Open Graph) -->
-    <meta property="og:title" content="منهج الصلاح والفوز — لتعرية الباطل وفهم الدين">
-    <meta property="og:description" content="الهرم البحثي المتدرج للتدبر من القاعدة للقمة - تصميم: صلاح الدين فوزي بن تعاريت.">
-    <meta property="og:url" content="https://tsts4242.github.io/manhaj-pyramid/">
-    <meta property="og:type" content="website">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --primary-navy: #114B82;
+            --dark-navy: #0B2E52;
+            --gold: #C5A059;
+            --gold-light: #E2C689;
+            --bg-cream: #F9F7F2;
+            --text-dark: #1E293B;
+            --white: #FFFFFF;
+        }
 
-"@id": "https://tsts4242.github.io/manhaj-pyramid/"
-  },
-  "headline": "هرم منهج البحث المتدرج: منهج الصلاح والفوز لتعرية الباطل وفهم الدين",
-  "alternativeHeadline": "The Pyramid of Success & Righteousness: A Methodology for Contemplation from Word to Certainty",
-  "description": "الهرم البحثي المتدرج للتدبر من القاعدة للقمة - منهج الصلاح والفوز لتعرية الباطل وفهم الدين، تصميم صلاح الدين فوزي بن تعاريت.",
-  "inLanguage": "ar",
-  "author": {
-    "@type": "Person",
-    "name": "صلاح الدين فوزي بن تعاريت"
-  },
-  "publisher": {
-    "@type": "Person",
-    "name": "صلاح الدين فوزي بن تعاريت"
-  },
-  "keywords": [
-    "هرم منهج البحث المتدرج",
-    "منهج الصلاح والفوز",
-    "تعرية الباطل وفهم الدين",
-    "صلاح الدين فوزي بن تعاريت",
-    "The Pyramid of Success and Righteousness"
-  ]
-}
-</script>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-</head>
-<body>
-    <div class="container">
-        <!-- بطاقة الترويسة العلوية -->
-        <header class="header-card">
-            <h1>منهج الصلاح والفوز</h1>
-            <div class="subtitle">لتعرية الباطل وفهم الدين</div>
-            <div class="tagline">من القاعدة للقمة</div>
-            <div class="author-badge">تصميم: صلاح الدين فوزي بن تعاريت</div>
-        </header>
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: var(--bg-cream);
+            color: var(--text-dark);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
 
-        <!-- أزرار التنقل الرئيسية الثلاثة -->
-        <nav class="main-nav">
-            <button type="button" id="btn-pyr-1" class="pyramid-btn">الهرم البحثي المتدرج للتدبر</button>
-            <button type="button" id="btn-articles" class="pyramid-btn pyramid-btn-articles">مقالات وأبحاث</button>
-            <button type="button" id="btn-pyr-2" class="pyramid-btn pyramid-btn-en">Asalah wal Fawz Pyramid</button>
-        </nav>
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--dark-navy) 0%, var(--primary-navy) 100%);
+            color: var(--white);
+            text-align: center;
+            padding: 2.5rem 1rem 2rem;
+            border-bottom: 4px solid var(--gold);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+        }
 
-        <!-- لوحة الهرم البحثي العربي -->
-        <section id="pyramid-box-1" class="pyramid-section" style="display: none;">
-            <div class="pyramid-note-box">التدرج من القاعدة للقمة — إحكام كل مستوى قبل الانتقال لما بعده</div>
-            <img id="img-pyramid1" src="pyramid1.png" alt="الهرم البحثي المتدرج للتدبر">
-            <div style="margin-top: 8px;">
-                <button type="button" id="btn-back-1" class="pyramid-back-btn">إغلاق</button>
-            </div>
-        </section>
+        header h1 {
+            font-family: 'Amiri', serif;
+            font-size: 2.6rem;
+            color: var(--gold-light);
+            margin-bottom: 0.4rem;
+        }
 
-        <!-- لوحة المقالات والأبحاث -->
-        <section id="articles-box" class="articles-section" style="display: none;">
-            <div class="pyramid-note-box">مقالات وأبحاث (اختر رقم المقال)</div>
-            <div id="articles-grid" class="articles-grid"></div>
-            <div id="article-viewer" class="article-viewer" style="display: none;"></div>
-            <button type="button" id="btn-back-articles" class="pyramid-back-btn" style="display: none;">إغلاق</button>
-        </section>
+        header .subtitle {
+            font-size: 1.25rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
 
-        <!-- لوحة الهرم الإنجليزي -->
-        <section id="pyramid-box-2" class="pyramid-section" style="display: none;">
-            <div class="pyramid-note-box">From Base to Summit — Gradual Contemplative Research</div>
-            <img id="img-pyramid2" src="pyramid2.png" alt="Asalah wal Fawz Pyramid">
-            <div style="margin-top: 8px;">
-                <button type="button" id="btn-back-2" class="pyramid-back-btn">Close</button>
-            </div>
-        </section>
+        header .tagline {
+            display: inline-block;
+            background: rgba(197, 160, 89, 0.18);
+            border: 1px solid var(--gold);
+            color: var(--gold-light);
+            padding: 0.25rem 1.2rem;
+            border-radius: 20px;
+            font-size: 0.95rem;
+            margin-bottom: 0.8rem;
+        }
 
-        <!-- بطاقة البحث والاستقراء -->
-        <main id="main-search-card" class="search-card">
-            <div class="search-input-group">
-                <input type="text" id="quran-word" class="search-input" placeholder="أدخل اللفظ القرآني للبحث والاستقراء (عربي / English / Français)..." autocomplete="off">
-                
-                <div class="actions search-buttons">
-                    <button type="button" id="submit-btn" class="btn-submit">ابدأ البحث</button>
-                    <button type="button" id="clear-btn" class="btn-clear">فسخ</button>
-                    <button type="button" id="listen-btn" class="btn-listen">استماع</button>
-                </div>
-            </div>
+        header .author {
+            font-size: 0.9rem;
+            color: #CBD5E1;
+        }
 
-            <!-- شريط المستويات من 1 إلى 6 -->
-            <div class="levels-bar">
-                <button type="button" class="level-btn" data-lvl="1">1</button>
-                <button type="button" class="level-btn" data-lvl="2">2</button>
-                <button type="button" class="level-btn" data-lvl="3">3</button>
-                <button type="button" class="level-btn" data-lvl="4">4</button>
-                <button type="button" class="level-btn" data-lvl="5">5</button>
-                <button type="button" class="level-btn" data-lvl="6">6</button>
-            </div>
+        /* Top Navigation Buttons */
+        .nav-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 1.8rem auto;
+            padding: 0 1rem;
+            max-width: 900px;
+        }
 
-            <!-- شريط اختيار الرواية -->
-            <div class="riwayah-bar">
-                <button type="button" class="riwayah-btn active" data-riwayah="hafs">حفص</button>
-                <button type="button" class="riwayah-btn" data-riwayah="qaloon">قالون</button>
-                <button type="button" class="riwayah-btn" data-riwayah="warsh">ورش</button>
-            </div>
-        </main>
+        .nav-btn {
+            padding: 0.85rem 1.6rem;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 700;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            border: 2px solid var(--gold);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+        }
 
-        <!-- مؤشر التحميل -->
-        <div id="loader" class="loader" style="display: none;">
-            جاري البحث والاستقراء بحسب المستويات...
-        </div>
+        /* الزر الأول باللون الأزرق الملكي الداكن والإطار الذهبي */
+        .btn-pyramid {
+            background-color: var(--primary-navy);
+            color: var(--white);
+        }
 
-        <!-- حاوية النتائج للمستويات الستة -->
-        <div id="results-wrapper" class="results-container" style="display: none; flex-direction: column;">
-            <article id="card-1" class="level-card" style="display: none;">
-                <h2 class="level-header">المستوى 1: الأصل اللغوي للكلمة (الجذر والترادف والمشتقات)</h2>
-                <div id="content-1"></div>
-            </article>
+        .btn-pyramid:hover {
+            background-color: var(--dark-navy);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 14px rgba(17, 75, 130, 0.3);
+        }
 
-            <article id="card-2" class="level-card" style="display: none;">
-                <h2 class="level-header">المستوى 2: التصنيف والموضع وعرض الآيات من القرآن</h2>
-                <div id="content-2"></div>
-            </article>
+        .btn-secondary {
+            background-color: var(--white);
+            color: var(--primary-navy);
+        }
 
-            <article id="card-3" class="level-card" style="display: none;">
-                <h2 class="level-header">المستوى 3: الأسفار والإصحاحات في العهد القديم (التوراة) والعهد الجديد ("4" الإنجيل) والزبور</h2>
-                <div id="content-3"></div>
-            </article>
+        .btn-secondary:hover {
+            background-color: var(--gold);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
 
-            <article id="card-4" class="level-card" style="display: none;">
-                <h2 class="level-header">المستوى 4: الموروث والمرويات (الصحاح والمشنا)</h2>
-                <div id="content-4"></div>
-            </article>
+        /* Main Container */
+        .container {
+            max-width: 950px;
+            margin: 0 auto 3rem;
+            padding: 0 1rem;
+        }
 
-            <article id="card-5" class="level-card" style="display: none;">
-                <h2 class="level-header">المستوى 5: محاولة فرز المحكم من المتشابه من الآيات</h2>
-                <div id="content-5"></div>
-            </article>
+        /* Search Box Card (Always visible on main screen) */
+        #search-box-card {
+            background: var(--white);
+            border: 2px solid var(--gold);
+            border-radius: 16px;
+            padding: 2rem 1.5rem;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+            margin-bottom: 2.5rem;
+            display: block;
+        }
 
-            <article id="card-6" class="level-card" style="display: none;">
-                <h2 class="level-header">المستوى 6: الاستنتاج والاستنباط والتأويل</h2>
-                <div id="content-6"></div>
-            </article>
-        </div>
-    </div>
+        .search-input-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.7rem;
+            margin-bottom: 1.2rem;
+        }
 
-    <script>
-        (function() {
-            function setupImageFallback(imgId, baseName) {
-                const img = document.getElementById(imgId);
-                if (!img) return;
-                const exts = ['png', 'jpg', 'jpeg', 'webp', 'PNG', 'JPG'];
-                let idx = 0;
-                img.onerror = function() {
-                    idx++;
-                    if (idx < exts.length) {
-                        img.src = baseName + '.' + exts[idx];
-                    }
-                };
-            }
-            setupImageFallback('img-pyramid1', 'pyramid1');
-            setupImageFallback('img-pyramid2', 'pyramid2');
+        .search-input-group input {
+            flex: 1;
+            min-width: 240px;
+            padding: 0.9rem 1.2rem;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 1.05rem;
+            border: 2px solid #CBD5E1;
+            border-radius: 10px;
+            outline: none;
+            transition: border-color 0.2s;
+        }
 
-            document.addEventListener('DOMContentLoaded', function() {
-                const btnArticles = document.getElementById('btn-articles');
-                const btnBackArticles = document.getElementById('btn-back-articles');
-                const articlesBox = document.getElementById('articles-box');
-                const searchCard = document.getElementById('main-search-card');
-                const resultsWrapper = document.getElementById('results-wrapper');
-                const loader = document.getElementById('loader');
+        .search-input-group input:focus {
+            border-color: var(--primary-navy);
+        }
 
-                function hideSearchForArticles() {
-                    if (resultsWrapper) resultsWrapper.style.setProperty('display', 'none', 'important');
-                    if (loader) loader.style.setProperty('display', 'none', 'important');
-                    if (searchCard) searchCard.style.setProperty('display', 'none', 'important');
-                }
+        .action-btn {
+            padding: 0.85rem 1.4rem;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
 
-                function restoreSearch() {
-                    if (searchCard) searchCard.style.removeProperty('display');
-                    if (resultsWrapper) resultsWrapper.style.removeProperty('display');
-                    if (loader) loader.style.removeProperty('display');
-                }
+        .btn-search {
+            background-color: var(--primary-navy);
+            color: var(--white);
+        }
 
-                if (btnArticles) {
-                    btnArticles.addEventListener('click', function() {
-                        setTimeout(hideSearchForArticles, 10);
-                    }, true);
-                }
+        .btn-clear {
+            background-color: #E2E8F0;
+            color: var(--text-dark);
+        }
 
-                if (articlesBox) {
-                    articlesBox.addEventListener('click', function(e) {
-                        if (e.target && (e.target.classList.contains('article-num-btn') || e.target.classList.contains('page-nav-btn'))) {
-                            setTimeout(hideSearchForArticles, 10);
-                        }
-                    }, true);
-                }
+        .btn-listen {
+            background-color: var(--gold);
+            color: var(--white);
+        }
 
-                if (btnBackArticles) {
-                    btnBackArticles.addEventListener('click', function() {
-                        setTimeout(restoreSearch, 10);
-                    }, true);
-                }
-            });
-        })();
-    </script>
-        <div style="text-align:center;margin:30px auto;padding:20px 8px;border-top:1px solid #ddd;"><div style="display:grid;grid-template-columns:repeat(5,1fr);gap:5px;width:100%;max-width:540px;margin:0 auto 12px;"><a href="https://facebook.com" target="_blank" style="display:flex;align-items:center;justify-content:center;padding:10px 2px;background:#1877F2;color:#fff;text-decoration:none;border-radius:6px;font-weight:bold;font-size:0.78rem;white-space:nowrap;">فيسبوك</a><a href="https://substack.com" target="_blank" style="display:flex;align-items:center;justify-content:center;padding:10px 2px;background:#FF6719;color:#fff;text-decoration:none;border-radius:6px;font-weight:bold;font-size:0.78rem;white-space:nowrap;">Substack</a><a href="https://t.me" target="_blank" style="display:flex;align-items:center;justify-content:center;padding:10px 2px;background:#0088cc;color:#fff;text-decoration:none;border-radius:6px;font-weight:bold;font-size:0.78rem;white-space:nowrap;">تيليغرام</a><a href="https://whatsapp.com" target="_blank" style="display:flex;align-items:center;justify-content:center;padding:10px 2px;background:#25D366;color:#fff;text-decoration:none;border-radius:6px;font-weight:bold;font-size:0.78rem;white-space:nowrap;">واتساب</a><a href="https://instagram.com" target="_blank" style="display:flex;align-items:center;justify-content:center;padding:10px 2px;background:#E1306C;color:#fff;text-decoration:none;border-radius:6px;font-weight:bold;font-size:0.78rem;white-space:nowrap;">انستغرام</a></div><p style="font-weight:bold;margin:0;font-size:0.9rem;white-space:nowrap;">تابع أبحاثنا وتواصل معنا:</p></div>
-        <section class="methodology-about" style="max-width: 800px; margin: 2rem auto; padding: 1.5rem; border-radius: 12px; background: rgba(255,255,255,0.05); line-height: 1.8; text-align: right;">
-  <h2>هرم منهج البحث المتدرج: منهج الصلاح والفوز لتعرية الباطل وفهم الدين</h2>
-  <p>يمثل فهم الخطاب الديني والتمييز بين الحق والباطل مسؤولية معرفية كبرى لا تستقيم بالانطباعات العابرة أو القراءات المجتزأة. ومن هذه الحاجة الملحّة، ينبثق <strong>"هرم منهج البحث المتدرج: منهج الصلاح والفوز لتعرية الباطل وفهم الدين"</strong> بوصفه إطارًا فكريًا ومنهجيًا متكاملًا يضبط حركة العقل أثناء التدبر والاستنباط، وينقل الباحث خطوة بخطوة من حدود الكلمة المفردة إلى رحابة اليقين المنضبط.</p>
-  
-  <h3>جوهر المنهج وفلسفته</h3>
-  <p>يقوم هذا النموذج على قاعدة جوهرية مفادها أن سلامة النتائج مرهونة بصحة المقدمات؛ فلا يمكن بناء تصور صحيح أو استنباط حكم سليم دون المرور بمسار تصاعدي محكم يربط بين أدوات اللغة والسياق ومقاصد الخطاب الكلية، ليكون الضمانة الحقيقية لتعرية الباطل وكشف التأويلات المتعسفة.</p>
-  
-  <h3>ثنائية الصلاح والفوز</h3>
-  <ul>
-    <li><strong>الصلاح المنهجي:</strong> استقامة أدوات البحث، والتزام الموضوعية، وإخضاع الفهم لقواعد العلم واللغة والترابط النصي بعيدًا عن الهوى أو الإسقاط المسبق.</li>
-    <li><strong>الفوز المعرفي:</strong> بلوغ درجة من الوضوح واليقين المطمئن، مع إدراك واعٍ لحدود العقل البشري والتسليم المطلق لله فيما استأثر به من علم الغيب.</li>
-  </ul>
-</section>
+        .action-btn:hover {
+            opacity: 0.9;
+        }
 
+        /* Controls Bar (Levels 1-6 & Qira'at) */
+        .controls-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid #E2E8F0;
+        }
 
-  
-    <!-- استدعاء ملفات الجافاسكريبت -->
-    <script src="articles.js"></script>
-    <script src="app.js"></script>
-</body>
-</html>
+        .level-pills, .qiraat-pills {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .pill-btn {
+            padding: 0.45rem 0.95rem;
+            border: 1.5px solid var(--primary-navy);
+            background: var(--white);
+            color: var(--primary-navy);
+            border-radius: 8px;
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .pill-btn.active, .pill-btn:hover {
+            background: var(--primary-navy);
+            color: var(--white);
+        }
+
+        /* Loading Spinner */
+        #loading-indicator {
+            display: none;
+            text-align: center;
+            padding: 1.5rem 0 0.5rem;
+        }
+
+        .loading-text {
+            font-weight: 700;
+            color: var(--primary-navy);
+            margin-bottom: 0.8rem;
+            font-size: 1.05rem;
+        }
+
+        .spinner {
+            width: 44px;
+            height: 44px;
+            margin: 0 auto;
+            border: 4px solid rgba(197, 160, 89, 0.3);
+            border-top: 4px solid var(--primary-navy);
+            border-right: 4px solid var(--gold);
+            border-radius: 50%;
+            animation: spin 0.9s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Levels Accordion / Cards */
+        .levels-section {
+            display: grid;
+            gap: 1rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .level-card {
+            background: var(--white);
+            border-right: 5px solid var(--primary-navy);
+            border-radius: 10px;
+            padding: 1.1rem 1.4rem;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+        }
+
+        .level-card h2 {
+            font-size: 1.15rem;
+            color: var(--primary-navy);
+        }
+
+        .level-result {
+            margin-top: 0.6rem;
+            font-size: 0.98rem;
+            color: #475569;
+            display: none;
+        }
+
+        /* Philosophy Article Section */
+        .article-box {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 2rem;
+            border: 1px solid #E2E8F0;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+        }
+
+        .article-box h2 {
+            font-family: 'Amiri', serif;
+            font-size: 1.75rem;
+            color: var(--primary-navy);
+            margin-bottom: 1rem;
+            border-bottom: 2px solid var(--gold);
+            padding-bottom: 0.5rem;
+        }
+
+        .article-box h3 {
+            font-size: 1.3rem;
+            color: var(--dark-navy);
+            margin: 1.4rem 0 0.6rem;
+        }
+
+        .article-box ul {
+            padding-right: 1.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .article-box li {
+            margin-bottom: 0.6rem;
+        }
+
+        /* Overlay Modal for Gallery & Articles */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(11, 46, 82, 0.85);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            padding: 1rem;
+        }
+
+        .modal-content {
+            background: var(--white);
+            border: 3px solid var(--gold);
+            border-radius: 16px;
+            max-width: 820px;
+            width: 100%;
+            max-height: 92vh;
+            overflow-y: auto;
+            position: relative;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+        }
+
+        .modal-close-btn {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            background: #DC2626;
+            color: var(--white);
+            border: none;
+            border-radius: 8px;
+            padding: 0.45rem 1rem;
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 700;
+            cursor: pointer;
+            font-size: 0.95rem;
+        }
+
+        .modal-title {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--primary-navy);
+            margin-bottom: 1rem;
+            padding-top: 0.3rem;
+        }
+
+        .slider-container {
