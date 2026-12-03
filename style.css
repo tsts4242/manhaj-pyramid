@@ -415,9 +415,8 @@ header .sub-tagline,
     cursor: pointer;
     transition: all 0.15s ease;
 }
-
 .riwayah-btn.active {
-    background: var(--primary);
+    background: var(--gold);
     color: var(--gold-light);
     border-color: var(--gold);
 }
