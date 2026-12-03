@@ -341,7 +341,7 @@ header .sub-tagline,
 #submit-btn,
 #searchBtn,
 .btn-submit {
-    background: var(--primary);
+    background: var(--gold);
     color: #fff;
 }
 
