@@ -416,7 +416,7 @@ header .sub-tagline,
     transition: all 0.15s ease;
 }
 .riwayah-btn.active {
-    background: var(--gold);
+    background: var(--primary);
     color: var(--gold-light);
     border-color: var(--gold);
 }
@@ -427,7 +427,7 @@ header .sub-tagline,
     align-items: center;
     text-align: center;
     padding: 18px;
-    color: var(--primary);
+    color: var(--gold);
     font-weight: 700;
 }
 
