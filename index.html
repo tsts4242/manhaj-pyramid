@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منهج الصلاح والفوز — لتعرية الباطل وفهم الدين</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        #btn-pyr-1 { background-color: #114B82 !important; border: 2px solid #C5A059 !important; color: #FFFFFF !important; }
+        #btn-pyr-1:hover { background-color: #0d3a66 !important; }
+            #btn-pyr-2 { background-color: #6B1D2F !important; border: 2px solid #C5A059 !important; color: #FFFFFF !important; }
+        .levels-bar .level-btn { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 6px 2px !important; line-height: 1.15; }
+        .level-sub-label { font-size: 0.68rem; font-weight: normal; margin-top: 2px; opacity: 0.9; }
+
+
+
+               .slider-wrapper { display: flex; align-items: center; justify-content: center; background: #f8fafc; border-radius: 12px; padding: 4px; margin: 10px 0; border: 1px solid #e2e8f0; }
+        .slider-wrapper img { width: 100%; max-height: 75vh; border-radius: 8px; object-fit: contain; display: block; }
+        .slider-controls-bar { display: flex; align-items: center; justify-content: center; gap: 24px; margin-top: 10px; }
+        .slider-nav-btn { background: rgba(17, 75, 130, 0.92); color: #fff; border: 1.5px solid #C5A059; width: 38px; height: 38px; border-radius: 50%; font-size: 1.1rem; font-weight: bold; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+        .slider-counter { font-weight: bold; color: #114B82; font-size: 1rem; margin: 0; }
+
+        .loader { text-align: center; padding: 24px 12px; font-weight: bold; color: #114B82; flex-direction: column; align-items: center; justify-content: center; }
+        .spinner-circle { width: 42px; height: 42px; border: 4px solid #e2e8f0; border-top: 4px solid #114B82; border-bottom: 4px solid #C5A059; border-radius: 50%; margin: 14px auto 0; animation: spinLoader 0.9s linear infinite; }
+        @keyframes spinLoader { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        .search-buttons { display: flex; flex-wrap: nowrap !important; gap: 6px; }
+        .search-buttons button { white-space: nowrap !important; }
+        .guide-header-bar { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #C5A059; padding-bottom: 10px; margin-bottom: 15px; gap: 10px; }
+        .guide-title { margin: 0; color: #114B82; font-size: 1.15rem; font-weight: bold; }
+        .guide-audio-btn { background-color: #114B82; color: #fff; border: 1.5px solid #C5A059; padding: 6px 14px; border-radius: 6px; font-weight: bold; cursor: pointer; white-space: nowrap; font-size: 0.9rem; }
+        .guide-audio-btn:hover { background-color: #0d3a66; }
+        .guide-content { text-align: right; line-height: 1.8; color: #1e293b; font-size: 0.98rem; max-height: 60vh; overflow-y: auto; padding-left: 6px; }
+        .guide-content h4 { color: #114B82; margin: 14px 0 6px; font-size: 1.05rem; }
+        .guide-content p { margin: 0 0 10px; }
+        .guide-content ul, .guide-content ol { padding-right: 20px; margin: 8px 0 14px; }
+        .guide-content li { margin-bottom: 8px; }
+         .info-oval-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 14px 0; }
+        .info-oval-btn { background-color: #EEF1F6; color: #1E293B; border: 1.5px solid #CBD5E1; border-radius: 50px; padding: 10px 6px; font-weight: bold; font-size: 0.92rem; cursor: pointer; transition: all 0.2s ease; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .info-oval-btn:hover, .info-oval-btn.active { background-color: #114B82; color: #FFFFFF; border-color: #C5A059; }
+        .info-viewer-card { background: #FFFFFF; border: 1px solid #e2e8f0; border-radius: 12px; padding: 16px; margin-top: 14px; text-align: right; }
+        .info-viewer-card img { max-width: 100%; max-height: 55vh; border-radius: 8px; display: block; margin: 0 auto 14px; object-fit: contain; }
+        .info-viewer-card h3 { color: #114B82; margin: 0 0 10px; border-bottom: 1.5px solid #C5A059; padding-bottom: 6px; }
+        .info-viewer-card p { line-height: 1.8; color: #1e293b; margin: 0 0 10px; }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header-card">
+            <h1>منهج الصلاح والفوز</h1>
+            <div class="subtitle">لتعرية الباطل وفهم الدين</div>
+            <div class="tagline">من القاعدة للقمة</div>
+            <div class="author-badge">تصميم: صلاح الدين فوزي بن تعاريت</div>
+        </header>
+
+              <nav class="main-nav">
+            <button type="button" id="btn-pyr-1" class="pyramid-btn">الهرم البحثي المتدرج للتدبر</button>
+            <button type="button" id="btn-pyr-2" class="pyramid-btn pyramid-btn-articles">مقالات وأبحاث</button>
+            <button type="button" id="btn-pyr-3" class="pyramid-btn pyramid-btn-en">معلومات</button>
+        </nav>
+
+                <section id="pyramid-box-1" class="pyramid-section" style="display: none;">
+            <div class="pyramid-note-box">التدرج من القاعدة للقمة — إحكام كل مستوى قبل الانتقال لما بعده</div>
+            <div class="slider-wrapper">
+                <img id="slider-img-pyr1" src="IMG_3.png" alt="مخطط الهرم">
+            </div>
+            <div class="slider-controls-bar">
+                <button type="button" class="slider-nav-btn" onclick="changeSlide('pyr1', -1)">❮</button>
+                <div id="slider-counter-pyr1" class="slider-counter">1 / 5</div>
+                <button type="button" class="slider-nav-btn" onclick="changeSlide('pyr1', 1)">❯</button>
+            </div>
+            <div style="margin-top: 14px; text-align: center;"><button type="button" id="btn-back-1" class="pyramid-back-btn">إغلاق</button></div>
+        </section>
+
+
+        <section id="pyramid-box-2" class="articles-section" style="display: none;">
+            <div class="pyramid-note-box" style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
+                <span style="text-align: right; line-height: 1.4;">مقالات وأبحاث<br><small style="font-weight: normal; font-size: 0.85em;">(اختر رقم المقال)</small></span>
+                <button type="button" id="article-listen-btn" class="guide-audio-btn" style="display: none;" onclick="toggleArticleSpeech()">استماع 🔊</button>
+            </div>
+            <div id="articles-grid" class="articles-grid"></div>
+            <div id="article-viewer" class="article-viewer" style="display: none;"></div>
+            <div style="margin-top: 12px; text-align: center;"><button type="button" id="btn-back-2" class="pyramid-back-btn">إغلاق</button></div>
+        </section>
+
+        <section id="pyramid-box-3" class="pyramid-section" style="display: none;">
+            <div class="pyramid-note-box" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; border-bottom: 2px solid #C5A059; padding-bottom: 8px;">
+                <span style="text-align: right; line-height: 1.4;">مفاهيم ومعلومات معرفية<br><small style="font-weight: normal; font-size: 0.85em;">(اختر المفهوم)</small></span>
+                <button type="button" id="info-listen-btn" class="guide-audio-btn" style="display: none;" onclick="toggleInfoSpeech()">استماع 🔊</button>
+            </div>
+            <div id="info-grid" class="info-oval-grid"></div>
+            <div id="info-viewer" class="info-viewer-card" style="display: none;"></div>
+            <div style="margin-top: 12px; text-align: center;"><button type="button" id="btn-back-3" class="pyramid-back-btn">إغلاق</button></div>
+        </section>
+
+        <section id="guide-box" class="pyramid-section" style="display: none;">
+            <div class="guide-header-bar">
+                <h3 class="guide-title">دليل منهج الصلاح والفوز</h3>
+                <button type="button" id="guide-listen-btn" class="guide-audio-btn" onclick="toggleGuideSpeech()">استماع 🔊</button>
+            </div>
+            <div id="guide-text-content" class="guide-content">
+                <h4>مقدمة: كيف نقرأ الهرم البحثي؟</h4>
+                <p>يقوم <strong>منهج الصلاح والفوز</strong> على مبدأ أساسي في البحث والتدبر، وهو البناء المعرفي التراكمي. فلا يمكن الوصول إلى فهم سليم أو استنباط دقيق دون تأسيس قاعدة لغوية ونصية متينة. صُمم هذا الهرم ليأخذ الباحث في رحلة منهجية منضبطة من القاعدة إلى القمة، بحيث يُحكم الباحث كل مستوى ويتقنه قبل الانتقال إلى المستوى الذي يليه، تجنباً للإسقاطات المسبقة أو القفز إلى النتائج.</p>
+
+                <h4>لماذا رُتبت المستويات بهذا التسلسل؟</h4>
+                <ul>
+                    <li><strong>المستوى الأول: الأصل اللغوي للكلمة (القاعدة الصلبة)</strong><br>القرآن نزل بلسان عربي مبين. قبل البحث في أي مفهوم، نبدأ بتجريد الكلمة وإعادتها إلى جذرها اللغوي، وفهم دلالاتها الأصلية ومشتقاتها، والتمييز الدقيق بينها وبين ما يُظن أنه مرادف لها.</li>
+                    <li><strong>المستوى الثاني: النص القرآني ومواضع الآيات (الميزان الحاكم)</strong><br>بعد ضبط المعنى اللغوي، نجمع كافة الآيات التي وردت فيها الكلمة أو مفهومها، وندرس سياقها ومواضعها في المصحف الشريف، مع الاستعانة بالقراءات المتواترة (حفص، قالون، ورش) لاستجلاء الفروق الدقيقة في المعنى.</li>
+                    <li><strong>المستوى الثالث: الكتب السماوية السابقة (التتبع التاريخي والرسالي)</strong><br>لأن الرسالات السماوية تنبع من مشكاة واحدة، ننتقل لمقارنة المفهوم في العهد القديم (التوراة والزبور) والعهد الجديد (الأناجيل الأربعة)، لرصد أوجه الاتفاق، أو تتبع مواضع التحريف والتبديل التي طرأت على المفاهيم عبر الزمن.</li>
+                    <li><strong>المستوى الرابع: الموروث والمرويات (الصحاح والتلمود)</strong><br>في هذه المرحلة، نعرض المفهوم على الموروث الروائي والتاريخي (سواء في كتب التراث الإسلامي أو التلمود)، ليس باعتباره مصدراً تشريعياً مستقلاً، بل لفهم السياق التاريخي لكيفية تطور الفهم البشري للنص، وتمييز الروايات الموافقة للنص من الدخيل والإسرائيليات.</li>
+                    <li><strong>المستوى الخامس: الشعر الجاهلي وديوان العرب (الشاهد اللغوي والبيئي)</strong><br>نعود هنا إلى لسان العرب الفطري قبل نزول الوحي، عبر المعلقات والشعر الجاهلي، لنستشهد به على صحة الاستعمال اللغوي، ونفهم البيئة الثقافية والاجتماعية التي خاطبها القرآن أول مرة.</li>
+                    <li><strong>المستوى السادس: فرز المحكم من المتشابه والاستنباط (قمة الهرم)</strong><br>بعد استيفاء كافة الأدوات اللغوية والنصية والتاريخية في المستويات الخمسة السابقة، يصبح الباحث مؤهلاً للوصول إلى قمة الهرم؛ حيث يتم رد الآيات المتشابهة إلى الآيات المحكمات، واستنباط الحكم أو الفهم النهائي البعيد عن الهوى والتقليد الأعمى.</li>
+                </ul>
+
+                <h4>كيف تستخدم هذا الموقع؟</h4>
+                <ol>
+                    <li>ابدأ بكتابة الكلمة أو المفهوم الذي تبحث عنه في شريط البحث.</li>
+                    <li>تنقّل بين الأزرار المرقمة <strong>(1 إلى 6)</strong> بالترتيب التصاعدي.</li>
+                    <li>لا تنتقل إلى مستوى أعلى قبل استيعاب معطيات المستوى الذي قبله.</li>
+                    <li>استعن بقسم <strong>مقالات وأبحاث</strong> وقسم <strong>معلومات</strong> لفهم المصطلحات المفتاحية التي يرتكز عليها المنهج.</li>
+                </ol>
+            </div>
+            <div style="margin-top: 14px; text-align: center;">
+                <button type="button" id="btn-back-guide" class="pyramid-back-btn" onclick="closeGuideBox()">إغلاق</button>
+            </div>
+        </section>
+
+        <main id="main-search-card" class="search-card">
+            <div class="search-input-group">
+                <input type="text" id="quran-word" class="search-input" placeholder="أدخل اللفظ القرآني المراد بحثه (Ar / En)." autocomplete="off">
+                <div class="actions search-buttons">
+                    <button type="button" id="submit-btn" class="btn-submit">ابدأ البحث</button>
+                    <button type="button" id="clear-btn" class="btn-clear">فسخ</button>
+                    <button type="button" id="guide-btn" class="btn-listen" onclick="openGuideBox()">دليل المنهج</button>
+                    <button type="button" id="listen-btn" style="display: none;"></button>
+                </div>
+            </div>
+                       <div class="levels-bar">
+                <button type="button" class="level-btn" data-lvl="1"><span>1</span><span class="level-sub-label">مستوى</span></button>
+                <button type="button" class="level-btn" data-lvl="2"><span>2</span><span class="level-sub-label">مستوى</span></button>
+                <button type="button" class="level-btn" data-lvl="3"><span>3</span><span class="level-sub-label">مستوى</span></button>
+                <button type="button" class="level-btn" data-lvl="4"><span>4</span><span class="level-sub-label">مستوى</span></button>
+                <button type="button" class="level-btn" data-lvl="5"><span>5</span><span class="level-sub-label">مستوى</span></button>
+                <button type="button" class="level-btn" data-lvl="6"><span>6</span><span class="level-sub-label">مستوى</span></button>
+            </div>
+
+            <div class="riwayah-bar">
+                <button type="button" class="riwayah-btn " data-riwayah="hafs">حفص</button>
+                <button type="button" class="riwayah-btn active" data-riwayah="qaloon">قالون</button>
+                <button type="button" class="riwayah-btn" data-riwayah="warsh">ورش</button>
+            </div>
+        </main>
+        <div id="loader" class="loader" style="display: none;">
+            <div>جاري التدبر بحسب المستويات</div>
+            <div class="spinner-circle"></div>
+        </div>
+        <div id="results-wrapper" class="results-container" style="display: none; flex-direction: column;">
+            <article id="card-1" class="level-card" style="display: none;">
+                <h2 class="level-header">المستوى 1: الأصل اللغوي</h2>
+                <div id="content-1"></div>
+            </article>
+            <article id="card-2" class="level-card" style="display: none;">
+                <h2 class="level-header">المستوى 2: الآيات القرآنية</h2>
+                <div id="content-2"></div>
+            </article>
+            <article id="card-3" class="level-card" style="display: none;">
+                <h2 class="level-header">المستوى 3: الكتب السابقة</h2>
+                <div id="content-3"></div>
+            </article>
+            <article id="card-4" class="level-card" style="display: none;">
+                <h2 class="level-header">المستوى 4: الموروث والمرويات</h2>
+                <div id="content-4"></div>
+            </article>
+            <article id="card-5" class="level-card" style="display: none;">
+                <h2 class="level-header">المستوى 5: الشعر الجاهلي</h2>
+                <div id="content-5"></div>
+            </article>
+            <article id="card-6" class="level-card" style="display: none;">
+                <h2 class="level-header">المستوى 6: المحكم والمتشابه</h2>
+                <div id="content-6"></div>
+            </article>
+        </div>
+    </div>
+    <script>
+        const pyr1Candidates = ["IMG_3.png", "IMG_2.png", "IMG_1.png", "IMG_4.png", "IMG_5.png"];
+        const infoLetters = ["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o"];
+        const infoCandidates = infoLetters.map(ch => "IMG_" + ch + ".png");
+        let pyr1Images = [...pyr1Candidates];
+        let infoImages = [...infoCandidates];
+        let currentSlide = { pyr1: 0, info: 0 };
+
+        function filterExistingImages(candidates, targetKey) {
+            const valid = []; let checked = 0;
+            candidates.forEach((file, idx) => {
+                const probe = new Image();
+                probe.onload = function() { valid[idx] = file; if (++checked === candidates.length) applyValid(valid, targetKey); };
+                probe.onerror = function() { if (++checked === candidates.length) applyValid(valid, targetKey); };
+                probe.src = file;
+            });
+        }
+        function applyValid(valid, targetKey) {
+            const cleaned = valid.filter(Boolean);
+            if (cleaned.length > 0) {
+                if (targetKey === 'pyr1') pyr1Images = cleaned; else infoImages = cleaned;
+                updateSlider(targetKey);
+            }
+        }
+        function updateSlider(type) {
+            const list = type === 'pyr1' ? pyr1Images : infoImages;
+            const img = document.getElementById(type === 'pyr1' ? 'slider-img-pyr1' : 'slider-img-info');
+            const counter = document.getElementById(type === 'pyr1' ? 'slider-counter-pyr1' : 'slider-counter-info');
+            if (img && list.length > 0) {
+                if (currentSlide[type] >= list.length) currentSlide[type] = 0;
+                img.src = list[currentSlide[type]];
+                counter.textContent = (currentSlide[type] + 1) + " / " + list.length;
+            }
+        }
+        window.changeSlide = function(type, step) {
+            const list = type === 'pyr1' ? pyr1Images : infoImages;
+            if (list.length === 0) return;
+            currentSlide[type] = (currentSlide[type] + step + list.length) % list.length;
+            updateSlider(type);
+        };
+        document.addEventListener('DOMContentLoaded', function() {
+            filterExistingImages(pyr1Candidates, 'pyr1');
+            
+        });
+
+                function openGuideBox() {
+                        ['pyramid-box-1', 'pyramid-box-2', 'pyramid-box-3', 'main-search-card'].forEach(id => {
+
+                const el = document.getElementById(id); if (el) el.style.display = 'none';
+            });
+            const box = document.getElementById('guide-box');
+            if (box) { box.style.display = 'block'; box.scrollIntoView({ behavior: 'smooth' }); }
+        }
+        function closeGuideBox() {
+            const box = document.getElementById('guide-box'); if (box) box.style.display = 'none';
+            const searchCard = document.getElementById('main-search-card'); if (searchCard) searchCard.style.display = 'block';
+            if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+            const btn = document.getElementById('guide-listen-btn'); if (btn) btn.innerHTML = 'استماع 🔊';
+        }
+
+        function toggleGuideSpeech() {
+            if (!('speechSynthesis' in window)) return;
+            const btn = document.getElementById('guide-listen-btn');
+            if (window.speechSynthesis.speaking) { window.speechSynthesis.cancel(); btn.innerHTML = 'استماع 🔊'; return; }
+            const text = document.getElementById('guide-text-content').innerText;
+            const speech = new SpeechSynthesisUtterance(text);
+            speech.lang = 'ar-SA';
+            speech.onstart = () => btn.innerHTML = 'إيقاف ⏹️';
+            speech.onend = () => btn.innerHTML = 'استماع 🔊';
+            window.speechSynthesis.speak(speech);
+        }
+    </script>
+
+    <div style="text-align:center;margin:30px auto;padding:20px 8px;border-top:1px solid #ddd;">
+        <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:5px;width:100%;max-width:540px;margin:0 auto 12px;">
+            <a href="https://facebook.com" target="_blank" style="display:flex;align-items:center;justify-content:center;padding:10px 2px;background:#1877F2;color:#fff;text-decoration:none;border-radius:6px;font-weight:bold;font-size:0.78rem;white-space:nowrap;">فيسبوك</a>
+            <a href="https://substack.com" target="_blank" style="display:flex;align-items:center;justify-content:center;padding:10px 2px;background:#FF6719;color:#fff;text-decoration:none;border-radius:6px;font-weight:bold;font-size:0.78rem;white-space:nowrap;">Substack</a>
+            <a href="https://t.me" target="_blank" style="display:flex;align-items:center;justify-content:center;padding:10px 2px;background:#0088cc;color:#fff;text-decoration:none;border-radius:6px;font-weight:bold;font-size:0.78rem;white-space:nowrap;">تيليغرام</a>
+            <a href="https://youtube.com" target="_blank" style="display:flex;align-items:center;justify-content:center;padding:10px 2px;background:#FF0000;color:#fff;text-decoration:none;border-radius:6px;font-weight:bold;font-size:0.78rem;white-space:nowrap;">يوتيوب</a>
+            <a href="https://instagram.com" target="_blank" style="display:flex;align-items:center;justify-content:center;padding:10px 2px;background:#E1306C;color:#fff;text-decoration:none;border-radius:6px;font-weight:bold;font-size:0.78rem;white-space:nowrap;">انستغرام</a>
+        </div>
+        <p style="font-weight:bold;margin:0;font-size:0.9rem;white-space:nowrap;">تابع أبحاثنا وتواصل معنا:</p>
+    </div>
+
+    <script src="articles.js"></script>
+    <script>
+        function toggleArticleSpeech() {
+            if (!('speechSynthesis' in window)) return;
+            const btn = document.getElementById('article-listen-btn');
+            if (window.speechSynthesis.speaking) {
+                window.speechSynthesis.cancel();
+                btn.innerHTML = 'استماع 🔊';
+                return;
+            }
+            const viewer = document.getElementById('article-viewer');
+            if (!viewer || !viewer.innerText.trim()) return;
+            const speech = new SpeechSynthesisUtterance(viewer.innerText);
+            speech.lang = 'ar-SA';
+            speech.onstart = () => btn.innerHTML = 'إيقاف ⏹️';
+            speech.onend = () => btn.innerHTML = 'استماع 🔊';
+            window.speechSynthesis.speak(speech);
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const viewer = document.getElementById('article-viewer');
+            const listenBtn = document.getElementById('article-listen-btn');
+            const backArticlesBtn = document.getElementById('btn-back-articles');
+
+            if (viewer && listenBtn) {
+                const observer = new MutationObserver(function() {
+                    if (viewer.style.display !== 'none' && viewer.innerText.trim() !== '') {
+                        listenBtn.style.display = 'inline-block';
+                    } else {
+                        listenBtn.style.display = 'none';
+                        if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+                        listenBtn.innerHTML = 'استماع 🔊';
+                    }
+                });
+                observer.observe(viewer, { attributes: true, childList: true, subtree: true });
+            }
+
+            if (backArticlesBtn) {
+                backArticlesBtn.addEventListener('click', function() {
+                    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+                    if (listenBtn) {
+                        listenBtn.style.display = 'none';
+                        listenBtn.innerHTML = 'استماع 🔊';
+                    }
+                });
+            }
+        });
+        function toggleInfoSpeech() {
+            if (!('speechSynthesis' in window)) return;
+            const btn = document.getElementById('info-listen-btn');
+            if (window.speechSynthesis.speaking) {
+                window.speechSynthesis.cancel();
+                btn.innerHTML = 'استماع 🔊';
+                return;
+            }
+            const viewer = document.getElementById('info-viewer');
+            if (!viewer || !viewer.innerText.trim()) return;
+            const speech = new SpeechSynthesisUtterance(viewer.innerText);
+            speech.lang = 'ar-SA';
+            speech.onstart = () => btn.innerHTML = 'إيقاف ⏹️';
+            speech.onend = () => btn.innerHTML = 'استماع 🔊';
+            window.speechSynthesis.speak(speech);
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const infoViewer = document.getElementById('info-viewer');
+            const infoListenBtn = document.getElementById('info-listen-btn');
+            const backInfoBtn = document.getElementById('btn-back-3');
+
+            if (infoViewer && infoListenBtn) {
+                const infoObserver = new MutationObserver(function() {
+                    if (infoViewer.style.display !== 'none' && infoViewer.innerText.trim() !== '') {
+                        infoListenBtn.style.display = 'inline-block';
+                    } else {
+                        infoListenBtn.style.display = 'none';
+                        if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+                        infoListenBtn.innerHTML = 'استماع 🔊';
+                    }
+                });
+                infoObserver.observe(infoViewer, { attributes: true, childList: true, subtree: true });
+            }
+
+            if (backInfoBtn) {
+                backInfoBtn.addEventListener('click', function() {
+                    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+                    if (infoListenBtn) {
+                        infoListenBtn.style.display = 'none';
+                        infoListenBtn.innerHTML = 'استماع 🔊';
+                    }
+                });
+            }
+        });
+
+
+        window.onerror = function(msg, url, line) { alert("الخطأ: " + msg + "\nفي السطر رقم: " + line); };
+        window.onunhandledrejection = function(e) { alert("خطأ أثناء البحث: " + e.reason); };
+    </script>
+     <script src="info.js"></script>
+
+    <script src="app.js?v=6"></script>
+</body>
+</html>
